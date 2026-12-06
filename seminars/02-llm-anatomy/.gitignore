@@ -1,0 +1,8 @@
+/teacher-only/
+/.cache/
+/.venv/
+__pycache__/
+.ipynb_checkpoints/
+/artifacts/notebook-run/
+/artifacts/*.pt
+!/artifacts/backup.pt
