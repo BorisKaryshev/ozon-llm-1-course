@@ -8,12 +8,13 @@
 
 ```bash
 uv sync
+uv run python prepare_assets.py
 uv run jupyter lab
 ```
 
 Откройте `seminar.ipynb`, выберите ядро проекта и выполняйте ячейки по порядку. Для работы достаточно CPU; GPU не требуется.
 
-Текстовые данные и маленькая заранее обученная модель уже включены. Сохраните структуру папок: notebook использует файлы `data/` и `artifacts/backup.pt`.
+Скрипт скачивает корпус Tiny Shakespeare в `data/tinyshakespeare.txt`. Достаточно запустить его один раз. Чекпойнт маленькой модели для примера с causal mask уже лежит в `artifacts/backup.pt`.
 
 ## Необязательный пример с GPT-2
 

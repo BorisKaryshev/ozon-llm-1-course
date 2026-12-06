@@ -6,3 +6,4 @@ __pycache__/
 /artifacts/notebook-run/
 /artifacts/*.pt
 !/artifacts/backup.pt
+/data/tinyshakespeare.txt
